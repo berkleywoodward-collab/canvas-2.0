@@ -1,0 +1,27 @@
+<div class="grid" id="grid">
+  <!-- Mission Control -->
+  <section class="card" id="missionCard">
+    <div class="title">Mission Control</div>
+    <div id="queue"></div>
+    <div class="row" style="margin-top:8px;">
+      <input id="newTask" placeholder="Add task..." />
+      <button onclick="addTask()">Add</button>
+    </div>
+  </section>
+
+  <!-- School-work -->
+  <section class="card" id="schoolCard">
+    <div class="title">School Calendar</div>
+    <div class="calendar" id="calendar"></div>
+    <div class="card" style="margin-top:8px;">
+      <div class="title" style="margin:0 0 6px 0">Assignments</div>
+      <div id="assignments"></div>
+    </div>
+  </section>
+</div>
+
+<!-- Logs (optional) -->
+<section class="card" id="logsCard">
+  <div class="title" style="margin:0 0 6px 0">Recent Events</div>
+  <div id="logs" style="max-height:140px; overflow:auto; font-family: ui-monospace, SFMono-Regular, monospace; font-size:.85em;"></div>
+</section>
